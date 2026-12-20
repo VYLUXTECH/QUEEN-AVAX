@@ -1,0 +1,9 @@
+node_modules/
+core/
+data/
+sessions/
+logs/
+media/
+.env
+.bundle-sig
+*.log
