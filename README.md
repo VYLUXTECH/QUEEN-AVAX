@@ -370,7 +370,13 @@ _Set with_ `.setlang fr` _— or just tell her:_ `.avax set language to French`
 
 | Variable | Required | What it does |
 |---|---|---|
+| `SESSION_ID` | — | Session ID from **pair.vxlabs.us.ci** (`QUEEN-AVAX~…`) — skips pairing entirely, survives restarts |
 | `PAIR_NUMBER` | first boot | Your WhatsApp number, digits only with country code — the pairing code is printed in the console |
+| `PREFIX` | — | Command prefix (default `.`) |
+| `COMMAND_MODE` | — | `public` — anyone can use commands · `private` — only you |
+| `AUTOREAD` / `AUTOTYPE` / `AUTORECORD` | — | `true` / `false` |
+| `SUDO` | — | Extra sudo numbers, comma-separated |
+| `STICKER_PACK_NAME` / `STICKER_AUTHOR_NAME` | — | Sticker pack name & author |
 | `PORT` / `SERVER_PORT` | — | Port for the bot's internal server (hosting panels set this for you) |
 
 ## 📋 Requirements
