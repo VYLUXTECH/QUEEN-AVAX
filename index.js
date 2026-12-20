@@ -129,7 +129,7 @@ async function main() {
             } catch (e) { log('pair request error:', e.message); }
         }
     } else if (!fs.existsSync(path.join(ROOT, 'sessions'))) {
-        log(`TIP: open the deployment's public URL (served on port ${port}) to pair, or set PAIR_NUMBER to pair from the console.`);
+        log('NOT PAIRED YET. Set the environment variable PAIR_NUMBER=<your number with country code> and restart — the pairing code will be printed here in the logs.');
     }
 }
 
