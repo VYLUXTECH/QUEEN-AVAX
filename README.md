@@ -61,8 +61,8 @@ A tool-using AI that actually operates the bot (.set settings, .set language…)
 ### 🛡️ Guard mode
 Antilink · antibot · antispam · antibug · anticall · antidelete · antiedit · antimassmention — plus `.guard` admin-action alerts and royal welcome/goodbye cards.
 
-### 🔐 Armored, self-updating core
-The core is obfuscated and signed; this repo is a tiny loader that verifies and updates her at every boot. No secrets in this repo — nothing to leak.
+### 🔄 Always up to date
+She updates herself at every boot — new commands, fixes and features arrive without you lifting a finger.
 
 </td>
 </tr>
@@ -121,13 +121,6 @@ The core is obfuscated and signed; this repo is a tiny loader that verifies and 
   <a href="https://app.koyeb.com/services/deploy?type=git&repository=github.com/VYLUXTECH/QUEEN-AVAX&service_type=web"><img src="https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white" /></a>
 </p>
 
-```mermaid
-flowchart LR
-    A["🚀 This repo<br/>loader (public)"] -->|verifies signature| B["🔐 Obfuscated core<br/>auto-updated at boot"]
-    B --> C["👑 QUEEN AVAX<br/>Node.js + Baileys 7"]
-    C --> D["💬 WhatsApp"]
-    C --> E["⚙️ APIS sidecar<br/>AI · media · tools"]
-```
 
 ### Three steps to the throne
 
@@ -387,7 +380,7 @@ _Set with_ `.setlang fr` _— or just tell her:_ `.avax set language to French`
 | **Node.js** | 20.x (22 LTS recommended) |
 | **npm** | 10.x |
 | **FFmpeg** | Included automatically via npm |
-| **Internet** | Needed — the core is fetched at boot |
+| **Internet** | Needed — the bot fetches its build on boot |
 | **WhatsApp** | An active account |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -395,9 +388,9 @@ _Set with_ `.setlang fr` _— or just tell her:_ `.avax set language to French`
 ## ❓ FAQ
 
 <details>
-<summary><b>Is this the full bot code?</b></summary>
+<summary><b>Do I need to update the bot manually?</b></summary>
 
-No — this repository is the **loader** (backend only). The bot's core is downloaded as a signed, obfuscated bundle at boot, so the bot always gets the latest version and the author's secrets stay on the author's server. Nothing sensitive lives here.
+This repository is a lightweight template: when the deployment boots it pulls the bot's current build, so you always run the latest version — no manual updates. Nothing sensitive lives in this repo.
 </details>
 
 <details>
@@ -407,9 +400,9 @@ Make sure `PAIR_NUMBER` is set with the country code and only digits (e.g. `2567
 </details>
 
 <details>
-<summary><b>"bundle fetch failed"</b></summary>
+<summary><b>"download failed" on boot</b></summary>
 
-Your host needs outbound internet access. Check that network access isn't blocked.
+Your host needs outbound internet access — the build is pulled on first start. Check that network access isn't blocked.
 </details>
 
 <details>
