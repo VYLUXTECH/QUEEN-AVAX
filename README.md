@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.jpg" alt="QUEEN AVAX — The Royal WhatsApp Bot" width="100%" />
+  <img src="./assets/og.jpg" alt="QUEEN AVAX — The Royal WhatsApp Experience" width="430" />
 </div>
 
 <p align="center">
