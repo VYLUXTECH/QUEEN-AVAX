@@ -379,7 +379,6 @@ _Set with_ `.setlang fr` _— or just tell her:_ `.avax set language to French`
 |---|---|---|
 | `PAIR_NUMBER` | first boot | Your WhatsApp number, digits only with country code — the pairing code is printed in the console |
 | `PORT` / `SERVER_PORT` | — | Port for the bot's internal server (hosting panels set this for you) |
-| `ADMIN_PASS` | — | Password for the `/admin` endpoints (optional) |
 
 ## 📋 Requirements
 

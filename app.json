@@ -1,20 +1,28 @@
 {
   "name": "QUEEN AVAX",
-  "description": "QUEEN AVAX — the royal WhatsApp bot",
-  "keywords": ["whatsapp", "bot", "baileys", "queen-avax"],
+  "description": "QUEEN AVAX \u2014 the royal WhatsApp bot",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "queen-avax"
+  ],
   "stack": "heroku/nodejs",
   "env": {
     "PAIR_NUMBER": {
       "description": "Your WhatsApp number with country code (e.g. 256701234567). The bot pairs automatically and prints the code in the logs.",
       "required": false
-    },
-    "ADMIN_PASS": {
-      "description": "Password for the /admin panel of this deployment (optional).",
-      "required": false
     }
   },
   "formation": {
-    "web": { "quantity": 1, "size": "eco" }
+    "web": {
+      "quantity": 1,
+      "size": "eco"
+    }
   },
-  "buildpacks": [{ "url": "heroku/nodejs" }]
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
 }
