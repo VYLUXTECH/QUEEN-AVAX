@@ -20,6 +20,7 @@
   <a href="#-meet-the-queen">The Queen</a> •
   <a href="#-why-shes-different">Why her</a> •
   <a href="#-deploy">Deploy</a> •
+  <a href="#-get-your-session-id">Session ID</a> •
   <a href="#-pairing">Pairing</a> •
   <a href="#-the-royal-court">Commands</a> •
   <a href="#-faq">FAQ</a>
@@ -121,27 +122,24 @@ She updates herself at every boot — new commands, fixes and features arrive wi
   <a href="https://app.koyeb.com/services/deploy?type=git&repository=github.com/VYLUXTECH/QUEEN-AVAX&service_type=web"><img src="https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  <a href="https://pair.vxlabs.us.ci"><img src="https://img.shields.io/badge/🔑_Get_your_Session_ID-pair.vxlabs.us.ci-a855f7?style=for-the-badge&labelColor=0a1224" alt="Get your Session ID" /></a>
+</p>
+
 
 ### Three steps to the throne
 
 **1 · Create a deployment** — choose your host above, pick this repo (`VYLUXTECH/QUEEN-AVAX`, branch `main`), runtime **Node.js 20+**, start command `npm start`.
 
-**2 · Give her your number** — in the Environment / Variables tab:
+**2 · Link your WhatsApp** — grab a **session ID** from [**pair.vxlabs.us.ci**](https://pair.vxlabs.us.ci) (fastest), or pair from the console with `PAIR_NUMBER`:
 
 ```env
-PAIR_NUMBER=256701234567
+SESSION_ID=QUEEN-AVAX~...      # from pair.vxlabs.us.ci
+# or
+PAIR_NUMBER=256701234567      # console pairing — the code is printed in your logs
 ```
 
-**3 · Watch the console** — a pairing code appears:
-
-```
-==================================================
-  *WHATSAPP PAIRING CODE for +256701234567:  XXXXXXXX
-  Phone: WhatsApp → Linked devices → Link with phone number
-==================================================
-```
-
-Type the code on your phone, and the crown is yours. Send `.menu` to begin. 👑
+**3 · Start it** — send `.menu` in your own chat and the crown is yours. 👑
 
 <details>
 <summary><b>🖥️ Manual install (VPS / Pterodactyl / any Node.js machine)</b></summary>
@@ -159,21 +157,39 @@ No web panel is needed — the bot is fully console-driven.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🔗 Pairing
+## 🔑 Get your Session ID
 
 <div align="center">
+  <a href="https://pair.vxlabs.us.ci"><img src="https://img.shields.io/badge/Open_pair.vxlabs.us.ci-9b6bff?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
+</div>
+
+The fastest way to link your WhatsApp — no console needed:
 
 | Step | What happens |
 |:--:|:--|
-| 1 | Set `PAIR_NUMBER` (country code + digits) in your host's variables and start the bot |
-| 2 | The console prints an **8-character pairing code** ~15 seconds after boot |
-| 3 | Phone → **WhatsApp → Linked devices → Link with phone number** → enter the code |
-| 4 | Done. Your session is saved in `sessions/` and she reconnects by herself forever |
-
-</div>
+| 1 | Open **[pair.vxlabs.us.ci](https://pair.vxlabs.us.ci)** and enter your number (country code first) |
+| 2 | Enter the pairing code **`PA1R-AVAX`** on your phone: **WhatsApp → Linked devices → Link with phone number** |
+| 3 | The page shows your **`QUEEN-AVAX~…` session ID** — it's also sent to your own chat |
+| 4 | Paste it into the **`SESSION_ID`** variable of your deployment and restart |
 
 > [!TIP]
-> The code expires in ~2 minutes. If it does — just restart the deployment for a fresh one. Once paired, you can remove `PAIR_NUMBER` from your variables.
+> `SESSION_ID` survives restarts and file wipes — you only pair once. Keep it secret: anyone with it controls your bot's WhatsApp.
+
+<details>
+<summary><b>Alternative — pair from the console (no session site)</b></summary>
+
+Set `PAIR_NUMBER` (country code + digits) in your host's variables and start the bot. After ~15 seconds the console prints:
+
+```
+==================================================
+  *WHATSAPP PAIRING CODE for +256701234567:  XXXXXXXX
+  Phone: WhatsApp → Linked devices → Link with phone number
+==================================================
+```
+
+Enter the code on your phone. Your session is saved in `sessions/` and the bot reconnects by itself forever. The code expires in ~2 minutes — restart the deployment for a fresh one.
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -400,9 +416,9 @@ This repository is a lightweight template: when the deployment boots it pulls th
 </details>
 
 <details>
-<summary><b>No pairing code in my logs?</b></summary>
+<summary><b>How do I pair?</b></summary>
 
-Make sure `PAIR_NUMBER` is set with the country code and only digits (e.g. `256701234567`), then restart. Wait ~15 seconds after boot — you'll see the boxed code in the console.
+Easiest: get a session ID at **[pair.vxlabs.us.ci](https://pair.vxlabs.us.ci)** and set `SESSION_ID` — done in 30 seconds. Or set `PAIR_NUMBER` with your number (country code + digits) and read the pairing code from the console after ~15 seconds.
 </details>
 
 <details>
